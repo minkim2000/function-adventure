@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>파이썬 함수 대모험</title>
+  <meta name="description" content="파이썬 초보자가 함수를 게임처럼 단계별로 익히는 웹앱">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐍</text></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 상단 HUD: 레벨 / XP / 하트 / 배지 -->
+  <header id="hud" class="hud hidden">
+    <button class="hud-title pixel" id="hud-home" title="월드 맵으로">🐍 함수 대모험</button>
+    <button class="hud-boss" id="hud-boss">🐲 최종 문제 풀기</button>
+    <div class="hud-stats">
+      <div class="hud-level pixel">Lv.<span id="hud-level">1</span></div>
+      <div class="xp-bar" title="경험치">
+        <div class="xp-fill" id="hud-xp-fill"></div>
+        <span class="xp-text" id="hud-xp-text">0 XP</span>
+      </div>
+      <div class="hud-hearts" id="hud-hearts" title="하트">❤️❤️❤️</div>
+      <div class="hud-badges" id="hud-badges" title="배지">🏅 0</div>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- 시작 화면 -->
+    <section id="screen-start" class="screen active">
+      <button class="boss-banner" id="btn-boss-direct">
+        <span class="bb-icon">🐲</span>
+        <span class="bb-text">
+          <span class="bb-kicker">문제 풀러 오셨나요? 수강생 제출용</span>
+          <span class="bb-title">최종 문제 5개 바로 풀기</span>
+          <span class="bb-sub">학번·이름·학과 입력 → 객관식 5문제 → 칭찬 코멘트 → 제출</span>
+        </span>
+        <span class="bb-go">GO ▶</span>
+      </button>
+      <div class="start-box card">
+        <div class="start-logo">🐍</div>
+        <h1 class="pixel title">파이썬 함수 대모험</h1>
+        <p class="start-sub">def부터 global까지, 섬을 하나씩 지나 최종 보스를 물리쳐라!</p>
+        <ul class="start-rules">
+          <li>🏝️ 스테이지마다 <b>설명 카드 → 체험 → 미니 퀴즈</b></li>
+          <li>⭐ 정답이면 <b>XP +10</b>, 오답이면 <b>하트 -1</b> (하트 3개)</li>
+          <li>🏅 스테이지를 클리어하면 배지 획득 &amp; 다음 섬 열림</li>
+          <li>🐲 마지막 보스: <b>객관식 5문제</b>를 풀고 제출!</li>
+        </ul>
+        <div class="start-btns">
+          <button class="btn primary big" id="btn-start">▶ 함수 배우며 모험 시작</button>
+        </div>
+        <button class="link-btn" id="btn-reset">진행 상황 초기화</button>
+      </div>
+    </section>
+
+    <!-- 월드 맵 -->
+    <section id="screen-map" class="screen">
+      <button class="boss-banner" id="btn-boss-direct2">
+        <span class="bb-icon">🐲</span>
+        <span class="bb-text">
+          <span class="bb-kicker">문제 풀러 오셨나요? 수강생 제출용</span>
+          <span class="bb-title">최종 문제 5개 바로 풀기</span>
+          <span class="bb-sub">학번·이름·학과 입력 → 객관식 5문제 → 칭찬 코멘트 → 제출</span>
+        </span>
+        <span class="bb-go">GO ▶</span>
+      </button>
+      <div class="map-head">
+        <h2 class="pixel">🗺️ 월드 맵</h2>
+        <p>스테이지를 클리어하면 다음 섬이 열려요. 🔒 잠긴 섬은 앞 스테이지를 먼저 깨세요!</p>
+      </div>
+      <div class="map-grid" id="map-grid"></div>
+      <div class="card badge-shelf">
+        <h3>🏅 배지 보관함</h3>
+        <div id="badge-list" class="badge-list"></div>
+      </div>
+    </section>
+
+    <!-- 스테이지 화면 (내용은 JS가 채움) -->
+    <section id="screen-stage" class="screen"></section>
+  </main>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/visualizer.js"></script>
+  <script src="js/stages.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
