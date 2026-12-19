@@ -4,7 +4,7 @@
 
 - 🌐 배포 주소: https://function-adventure.vercel.app
 - 💻 GitHub: https://github.com/minkim2000/function-adventure
-- 📊 결과 시트: `(구글시트 주소를 여기에 적기)`
+- 📊 결과 시트: https://docs.google.com/spreadsheets/d/1Fczsz4gffJEJLuG6OlG0ItHeQfzd4Wjg-dFd23Tyg0Q/edit?usp=sharing
 
 ## 게임 방법
 
