@@ -2,7 +2,8 @@
 
 파이썬 초보자가 **함수**를 게임처럼 한 단계씩 익히는 웹앱입니다. (코딩 기초 기말과제)
 
-- 🌐 배포 주소: `https://(버셀 주소를 여기에 적기).vercel.app`
+- 🌐 배포 주소: https://function-adventure.vercel.app
+- 💻 GitHub: https://github.com/minkim2000/function-adventure
 - 📊 결과 시트: `(구글시트 주소를 여기에 적기)`
 
 ## 게임 방법
